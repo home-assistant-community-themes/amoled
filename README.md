@@ -69,3 +69,16 @@ Or using submodules:
 cd themes/
 git submodule add https://github.com/home-assistant-community-themes/amoled.git
 ```
+
+## Development
+
+With Docker and Compose installed, run these from this repository:
+
+```bash
+docker compose up               # Home Assistant with this theme, at http://localhost:8123
+docker compose run --rm lint    # the pull request check
+```
+
+Sign in with `dev` / `dev`. Saving `themes/amoled.yaml` updates the open page. The "Theme check" dashboard shows the common cards and controls.
+
+Editors that support [dev containers](https://containers.dev/supporting) can open this repository in the same container.
